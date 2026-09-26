@@ -1,0 +1,8 @@
+diff <(./MyEcho hello world) <(echo hello world)
+diff <(./MyEcho) <(echo)
+diff <(./MyEcho "a   b" c) <(echo "a   b" c)
+diff <(./MyEcho one) <(echo one)
+diff <(./MyEcho -n hello world) <(echo -n hello world)
+diff <(./MyEcho hello -n world) <(echo hello -n world)
+diff <(./MyEcho -n) <(echo -n)
+diff <(./MyEcho -n one) <(echo -n one)
