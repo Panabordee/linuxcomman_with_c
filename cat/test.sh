@@ -1,0 +1,6 @@
+diff <(./mycat hello.txt) <(cat hello.txt)
+diff <(./mycat nonl.txt) <(cat nonl.txt)
+diff <(./mycat empty.txt) <(cat empty.txt)
+diff <(./mycat hello.txt nonl.txt) <(cat hello.txt nonl.txt)
+diff <(./mycat nothere.txt 2>&1) <(cat nothere.txt 2>&1)
+diff <(./mycat hello.txt nothere.txt 2>&1) <(cat hello.txt nothere.txt 2>&1)
